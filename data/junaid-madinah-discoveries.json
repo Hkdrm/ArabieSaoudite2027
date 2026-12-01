@@ -4327,9 +4327,114 @@
         "boutique parfum",
         "vidéo terrain"
       ]
+    },
+    {
+      "id": "black-stone-suroor-oud",
+      "name_fr": "Pierre noire — Suroor · دهن عود الحجر الأسود",
+      "city": "jeddah",
+      "area": "Boutique en ligne ; adresse physique à confirmer",
+      "description_fr": "Piste prioritaire : huile de oud annoncée 100 % naturelle, originaire du Manipur (Inde), référence NODOUDINDKABB. L'agence officielle saoudienne SPA confirme l'usage de oud haut de gamme sur la Pierre noire, mais aucun lien entre ce produit et le fournisseur du Haram n'est établi.",
+      "practical_notes_fr": "Demander la contenance, un échantillon et une preuve de fourniture au Haram. Ne pas appliquer de parfum en état d'ihram. السلام عليكم ورحمة الله وبركاته، أبحث عن دهن العود الأصلي الذي يُستخدم فعلياً في تطييب الحجر الأسود في المسجد الحرام، وليس عطراً مستوحى من رائحته. هل شركتكم هي المورّد لهذا الدهن؟ وهل يمكن شراء نفس النوع والجودة من أحد فروعكم في مكة المكرمة؟ وما اسمه بالتحديد وسعره؟ جزاكم الله خيراً.",
+      "cost": "Dès 93,36 USD, soit env. 350 SAR / 75 CHF (indicatif, à revérifier)",
+      "official_url": "https://suroor.com/دهن-عود-الحجر-الأسود/p382172106",
+      "category": "perfume",
+      "subcategory": "black_stone_fragrance",
+      "source": {
+        "creator": "SPA et fiches commerciales, décembre 2026",
+        "references": [
+          "https://suroor.com/دهن-عود-الحجر-الأسود/p382172106",
+          "https://www.spa.gov.sa/1380443",
+          "https://www.spa.gov.sa/w1855558"
+        ]
+      },
+      "verification": {
+        "source_detail": "Produit commercial repéré ; identité avec le parfum du Haram non démontrée",
+        "independently_verified": false,
+        "location_verified": false,
+        "price_verified": false,
+        "access_verified": false,
+        "last_verified": "2026-12-01"
+      },
+      "interest_tags": [
+        "Pierre noire",
+        "الحجر الأسود",
+        "oud",
+        "parfum",
+        "authenticité à confirmer"
+      ]
+    },
+    {
+      "id": "black-stone-surrati-edp",
+      "name_fr": "Pierre noire — Surrati Hajar Al Aswad 140 ml",
+      "city": "makkah",
+      "area": "Demander à la boutique Surrati près du Haram",
+      "description_fr": "Eau de parfum inspirée de la Pierre noire, accords oud, musc et bois. Ce n'est pas une preuve qu'il s'agit de l'huile utilisée au Haram.",
+      "practical_notes_fr": "Demander à Surrati la référence réellement utilisée au Haram, le prix et la disponibilité. Message en arabe : السلام عليكم ورحمة الله وبركاته، أبحث عن دهن العود الأصلي الذي يُستخدم فعلياً في تطييب الحجر الأسود في المسجد الحرام، وليس عطراً مستوحى من رائحته. هل شركتكم هي المورّد لهذا الدهن؟ وهل يمكن شراء نفس النوع والجودة من أحد فروعكم في مكة المكرمة؟ وما اسمه بالتحديد وسعره؟ جزاكم الله خيراً.",
+      "cost": "Repère antérieur : 70,75 SAR / env. 15 CHF, non revérifié",
+      "official_url": "https://surrati.sa/en/branches/page-1550855718",
+      "category": "perfume",
+      "subcategory": "black_stone_fragrance",
+      "source": {
+        "creator": "SPA et fiches commerciales, décembre 2026",
+        "references": [
+          "https://surrati.sa/en/branches/page-1550855718",
+          "https://asrar-co.com/en/surrati-hajar-al-aswad-eau-de-parfum-140ml/p631121779",
+          "https://uksurrati.com/products/hajar-al-aswad-eau-de-parfum-140ml-wholesale",
+          "https://www.spa.gov.sa/1380443"
+        ]
+      },
+      "verification": {
+        "source_detail": "Produit commercial repéré ; identité avec le parfum du Haram non démontrée",
+        "independently_verified": false,
+        "location_verified": false,
+        "price_verified": false,
+        "access_verified": false,
+        "last_verified": "2026-12-01"
+      },
+      "interest_tags": [
+        "Pierre noire",
+        "الحجر الأسود",
+        "oud",
+        "parfum",
+        "authenticité à confirmer"
+      ]
+    },
+    {
+      "id": "black-stone-tayba-musk",
+      "name_fr": "Pierre noire — Tayba Oud · مسك الحجر الأسود",
+      "city": "makkah",
+      "area": "Vente en ligne ; aucune boutique locale confirmée",
+      "description_fr": "Huile parfumée Black Stone Musk, alternative commerciale musquée. Aucun lien établi avec le parfum effectivement utilisé sur la Pierre noire.",
+      "practical_notes_fr": "Comparer sur touche après la sortie de l'ihram. Vérifier prix, contenance et livraison.",
+      "cost": "Repère antérieur : dès 10 SAR / env. 2 CHF, non revérifié",
+      "official_url": "https://taybaaoud.com/products/BLACK-STONE-MUSK-OIL",
+      "category": "perfume",
+      "subcategory": "black_stone_fragrance",
+      "source": {
+        "creator": "SPA et fiches commerciales, décembre 2026",
+        "references": [
+          "https://taybaaoud.com/products/BLACK-STONE-MUSK-OIL",
+          "https://www.spa.gov.sa/1380443"
+        ]
+      },
+      "verification": {
+        "source_detail": "Produit commercial repéré ; identité avec le parfum du Haram non démontrée",
+        "independently_verified": false,
+        "location_verified": false,
+        "price_verified": false,
+        "access_verified": false,
+        "last_verified": "2026-12-01"
+      },
+      "interest_tags": [
+        "Pierre noire",
+        "الحجر الأسود",
+        "oud",
+        "parfum",
+        "authenticité à confirmer"
+      ]
     }
   ],
-  "updated": "2026-11-14",
+  "updated": "2026-12-01",
   "audit_metadata": {
     "audit_date": "2026-11-14",
     "scope": "Vérification documentaire du catalogue existant et extraction complémentaire d'adresses depuis vidéos indexées de Junaid, annuaires locaux et sites officiels",
