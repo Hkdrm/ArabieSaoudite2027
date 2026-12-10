@@ -164,6 +164,28 @@
   views.import = (el, arg) => {
     let d = null;
     try { const b64 = String(arg || '').replace(/-/g, '+').replace(/_/g, '/'); d = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(b64), c => c.charCodeAt(0)))); } catch (e) { d = null; }
+    if (d && d.type === 'stay') {
+      const s = d.stay || {};
+      const validDate = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0,10) === v;
+      const cleanText = (v,n) => typeof v === 'string' ? v.trim().slice(0,n) : '';
+      const name = cleanText(s.name,200);
+      const price = s.price;
+      if (!name || !['makkah','madinah','jeddah','riyadh','alula','taif','other'].includes(s.city) || !validDate(s.in) || !validDate(s.out) || s.in >= s.out || typeof price !== 'number' || !Number.isFinite(price) || price < 0 || price > 1000000 || !['CHF','USD','SAR','EUR','GBP'].includes(s.cur) || !['todo','paid','onsite'].includes(s.pay)) {
+        el.innerHTML = '<h2>'+esc(t('import_err'))+'</h2><a href="#/stay">'+esc(t('cancel'))+'</a>'; return;
+      }
+      const stay = { id:'s'+Date.now(), city:s.city, name, status:s.status === 'booked' ? 'booked' : 'todo', in:s.in, out:s.out, addr:cleanText(s.addr,300), phone:cleanText(s.phone,40), notes:cleanText(s.notes,1000), link:'', ref:'', price, cur:s.cur, pay:s.pay, paidAmt:0 };
+      const existing = () => (S.stays || []).find(x => x.city === stay.city && x.in === stay.in && x.out === stay.out && (x.name || '').trim().toLowerCase() === name.toLowerCase());
+      const rows = [name, stay.in+' → '+stay.out, price+' '+stay.cur, t(stay.pay === 'onsite' ? 'pay_onsite' : stay.pay === 'paid' ? 'pay_paid' : 'pay_todo'), stay.addr, stay.phone, stay.notes].map(v => '<p>'+esc(v)+'</p>').join('');
+      el.innerHTML = '<h2>'+esc(t('import'))+'</h2><div class="card">'+rows+'<button id="stayImpOk">✓ '+esc(t('save'))+'</button> <a href="#/stay">'+esc(t('cancel'))+'</a></div>';
+      $('#stayImpOk', el).onclick = () => {
+        if (existing()) { toast('Réservation déjà présente / Stay already exists'); location.hash = '#/stay'; return; }
+        S.stays = [...(S.stays || []), stay];
+        save('stays');
+        if (!(store.get('stays',[]) || []).some(x => x.id === stay.id)) { S.stays = S.stays.filter(x => x.id !== stay.id); return; }
+        toast(t('imported')); location.hash = '#/stay';
+      };
+      return;
+    }
     const RX = { date1: /^\d{4}-\d{2}-\d{2}$/, date2: /^\d{4}-\d{2}-\d{2}$/, noOut: /^[A-Z0-9]{2}\s?\d{1,4}[A-Z]?$/, noRet: /^[A-Z0-9]{2}\s?\d{1,4}[A-Z]?$/,
       from: /^[A-Z]{3}$/, to: /^[A-Z]{3}$/, retFrom: /^[A-Z]{3}$/, retTo: /^[A-Z]{3}$/, depOut: /^\d{2}:\d{2}$/, arrOut: /^\d{2}:\d{2}$/, depRet: /^\d{2}:\d{2}$/, arrRet: /^\d{2}:\d{2}$/,
       termOut: /^[\w -]{1,8}$/, termRet: /^[\w -]{1,8}$/ };
